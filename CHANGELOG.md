@@ -1,3 +1,7 @@
+**1.43.0**
+
+Reports the **vue** loading context to the payment form on init (needs **@solidgate/client-sdk-loader** 1.46.0)
+
 **1.42.0**
 
 Added `satispayButtonParams` and `satispayContainerRef` to the `Payment` component input properties to allow enabling and configuring Satispay
