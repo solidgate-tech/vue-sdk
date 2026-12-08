@@ -1,6 +1,6 @@
 {
   "name": "@solidgate/vue-sdk",
-  "version": "1.43.0",
+  "version": "1.46.0",
   "repository": "https://github.com/solidgate-tech/vue-sdk",
   "files": [
     "dist"
